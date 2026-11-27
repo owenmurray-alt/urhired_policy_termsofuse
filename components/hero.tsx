@@ -1,4 +1,3 @@
-import { Mic } from 'lucide-react'
 import Image from 'next/image'
 
 import { LiveTrackerLink } from '@/components/live-tracker-link'
@@ -79,31 +78,8 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative flex flex-col items-center gap-8">
+        <div className="relative flex justify-center">
           <div className="absolute inset-0 -z-10 mx-auto my-auto h-64 w-64 rounded-full bg-brand-soft blur-3xl md:h-80 md:w-80" />
-          <div className="w-full max-w-md rounded-3xl border border-border bg-card p-6">
-            <p className="inline-flex rounded-full bg-brand-soft/60 px-3 py-1 text-sm font-600 text-brand">
-              Neuro-inclusive
-            </p>
-            <p className="mt-3 font-heading text-3xl font-700 leading-tight tracking-tight text-foreground sm:text-4xl">
-              <span className="block">Ace Your</span>
-              <span className="block">
-                Next <span className="text-brand">Interview</span>
-              </span>
-            </p>
-            <div className="mt-3 flex items-end justify-between gap-4">
-              <p className="text-base leading-relaxed text-muted-foreground">
-                <span className="block">Built for neurodivergent jobseekers.</span>
-                <span className="block">Made for every jobseeker.</span>
-              </p>
-              <span
-                aria-hidden="true"
-                className="flex size-11 shrink-0 items-center justify-center rounded-full bg-brand-soft/60 text-brand"
-              >
-                <Mic className="size-5" />
-              </span>
-            </div>
-          </div>
           <Image
             src="/assets/tessa-body-2.png"
             alt="Tessa, the URHired AI interview coach"

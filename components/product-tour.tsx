@@ -2,8 +2,8 @@ import Image from 'next/image'
 
 const screens = [
   {
-    src: '/assets/tessa-app-practice.jpg',
-    alt: 'Tessa app home screen showing an Interview practice button and an upcoming interview schedule.',
+    src: '/assets/tessa-app-ace-interview.jpg',
+    alt: 'Neuro-inclusive. Ace your next interview. Built for neurodivergent jobseekers, made for every jobseeker. Tessa app home screen showing an Interview practice button and an upcoming interview schedule.',
     title: 'Practise at their own pace',
     body: 'Candidates start a mock interview whenever they are ready, for the exact role they have applied for. They can answer by voice or text.',
   },

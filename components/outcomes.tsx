@@ -7,7 +7,7 @@ export function Outcomes() {
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-6 py-16 md:py-24">
         <div className="flex max-w-3xl flex-col gap-4">
           <p className="text-sm font-600 uppercase tracking-widest text-primary">
-            Tessa&apos;s impact
+            Tessa changing lives
           </p>
           <h2
             id="results-heading"

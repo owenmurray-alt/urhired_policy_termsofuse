@@ -5,6 +5,8 @@ import { useEffect, useState } from 'react'
 const STORAGE_KEY = 'urhired-cookie-consent'
 const CONSENT_DAYS = 180
 
+export const CONSENT_CHANGE_EVENT = 'urhired-cookie-consent-change'
+
 type ConsentValue = 'all' | 'necessary'
 
 type StoredConsent = {
@@ -12,7 +14,7 @@ type StoredConsent = {
   expires: number
 }
 
-function readConsent(): StoredConsent | null {
+export function readConsent(): StoredConsent | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
     if (!raw) return null
@@ -62,6 +64,7 @@ export function CookieConsent() {
 
   function handleChoice(value: ConsentValue) {
     writeConsent(value)
+    window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT))
     setVisible(false)
   }
 

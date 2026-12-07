@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Inter, Poppins } from 'next/font/google'
 import { CookieConsent } from '@/components/cookie-consent'
+import { PostHogProvider } from '@/components/posthog-provider'
 import { WhatsAppButton } from '@/components/whatsapp-button'
 import './globals.css'
 
@@ -163,9 +164,11 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {children}
-        <WhatsAppButton />
-        <CookieConsent />
+        <PostHogProvider>
+          {children}
+          <WhatsAppButton />
+          <CookieConsent />
+        </PostHogProvider>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

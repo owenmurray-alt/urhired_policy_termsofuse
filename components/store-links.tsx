@@ -17,45 +17,31 @@ const stores = [
 
 export function StoreLinks() {
   return (
-    <div
-      id="get-the-app"
-      className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between"
-    >
-      <div className="flex flex-col gap-1">
-        <h3 className="font-heading text-xl font-semibold text-foreground">
-          Get Tessa: AI Interview Coach
-        </h3>
-        <p className="text-sm leading-relaxed text-muted-foreground">
-          Available on iPhone, iPad and Android.
-        </p>
-      </div>
-
-      <ul className="flex flex-col gap-3 sm:flex-row">
-        {stores.map((store) => (
-          <li key={store.name}>
-            <a
-              href={store.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex min-h-14 items-center gap-3 rounded-2xl border border-border bg-card px-5 py-2.5 text-foreground transition-colors hover:border-brand hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+    <ul className="flex flex-wrap gap-2.5 sm:gap-4">
+      {stores.map((store) => (
+        <li key={store.name}>
+          <a
+            href={store.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex h-12 items-center gap-2 rounded-lg bg-ink px-3 text-ink-foreground sm:gap-2.5 sm:px-3.5 transition-colors hover:bg-brand-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+              className="size-5 shrink-0 fill-current sm:size-6"
             >
-              <svg
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-                focusable="false"
-                className="size-6 shrink-0 fill-current"
-              >
-                <path d={store.iconPath} />
-              </svg>
-              <span className="flex flex-col text-left leading-tight">
-                <span className="text-sm text-muted-foreground">{store.prefix}</span>
-                <span className="font-heading text-base font-semibold">{store.name}</span>
-              </span>
-              <span className="sr-only">(opens in a new tab)</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
+              <path d={store.iconPath} />
+            </svg>
+            <span className="flex flex-col text-left">
+              <span className="text-[0.625rem] leading-[1.2]">{store.prefix}</span>
+              <span className="font-semibold leading-[1.1] sm:text-lg">{store.name}</span>
+            </span>
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   )
 }

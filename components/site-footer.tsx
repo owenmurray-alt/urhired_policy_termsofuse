@@ -5,91 +5,99 @@ import {
   LINKEDIN_FOUNDER_URL,
   LinkedInLink,
 } from '@/components/linkedin-link'
+import { BOOK_DEMO_URL } from '@/lib/site-links'
+
+const footerLink = 'transition-colors hover:text-ink-foreground'
+const footerLinkedIn = 'text-ink-foreground hover:text-brand-soft'
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border bg-secondary">
-      <div className="mx-auto grid w-full max-w-312 gap-10 px-6 py-14 md:grid-cols-[1.6fr_1fr_1fr]">
-        <div>
+    <footer className="bg-ink text-ink-foreground">
+      <div className="mx-auto grid w-full max-w-312 gap-10 px-5 py-14 sm:px-6 md:grid-cols-[2.6fr_1.6fr_auto] md:gap-12 md:py-18">
+        <div className="flex flex-col items-start gap-4">
           <div className="flex items-center gap-3">
-            <span className="inline-flex rounded-lg bg-card px-2.5 py-1.5">
+            <span className="inline-flex rounded-lg bg-background px-3 py-2">
               <Image
                 src="/assets/urhired-wordmark.png"
                 alt="ur hired"
                 width={120}
                 height={47}
-                className="h-7 w-auto object-contain"
+                className="h-6 w-auto object-contain"
               />
             </span>
             <Image
-              src="/assets/nd-symbol.png"
+              src="/figma/neurodiversity-infinity.webp"
               alt="Neurodiversity infinity symbol"
-              width={28}
-              height={28}
-              className="h-6 w-6 object-contain"
+              width={160}
+              height={82}
+              className="w-8 object-contain"
             />
           </div>
-          <p className="mt-4 max-w-sm leading-relaxed text-muted-foreground">
-            AI-powered interview coaching, deployed through the organisations already supporting your
-            community.
+          <p className="max-w-110 text-lg leading-[1.4] text-brand-soft text-pretty">
+            AI-powered interview coaching, deployed through the organisations already supporting
+            your community.
           </p>
-          <LinkedInLink href={LINKEDIN_COMPANY_URL} className="mt-4">
+          <LinkedInLink href={LINKEDIN_COMPANY_URL} className={footerLinkedIn}>
             Follow URHired on LinkedIn
           </LinkedInLink>
         </div>
 
-        <div>
-          <h4 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
-            Company
-          </h4>
-          <div className="mt-4 flex flex-col gap-3 text-sm text-muted-foreground">
-            <a href="/#about" className="transition-colors hover:text-foreground">
-              About
-            </a>
-            <a href="/#who" className="transition-colors hover:text-foreground">
-              Who we work with
-            </a>
-            <a href="/contact" className="transition-colors hover:text-foreground">
-              Contact
-            </a>
-            <a
-              href="https://calendly.com/owen-murray-urhired/tessa-demo-call"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-colors hover:text-foreground"
-            >
-              Book a call
-            </a>
-          </div>
-        </div>
+        <nav aria-label="Company" className="flex flex-col gap-4">
+          <h2 className="text-sm font-semibold leading-[1.4]">Company</h2>
+          <ul className="flex flex-col gap-4 text-sm leading-[1.4] text-brand-soft">
+            <li>
+              <a href="/#who" className={footerLink}>
+                For organisations
+              </a>
+            </li>
+            <li>
+              <a href="/#faq" className={footerLink}>
+                Security
+              </a>
+            </li>
+            <li>
+              <a
+                href={BOOK_DEMO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={footerLink}
+              >
+                Book a demo
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="/#get-the-app" className={footerLink}>
+                Download the app
+              </a>
+            </li>
+          </ul>
+        </nav>
 
-        <div>
-          <h4 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
-            Contact
-          </h4>
-          <address className="mt-4 text-sm not-italic leading-relaxed text-muted-foreground">
-            Owen Murray
-            <br />
-            6 Fern Road, Sandyford
-            <br />
-            Dublin, D18 FP98, Ireland
-            <br />
-            +353 83 804 6428
+        <div className="flex flex-col items-start gap-4">
+          <h2 className="text-sm font-semibold leading-[1.4]">Contact</h2>
+          <address className="flex flex-col gap-4 text-sm not-italic leading-[1.4] text-brand-soft">
+            <span>Owen Murray</span>
+            <span>6 Fern Road, Sandyford</span>
+            <span>Dublin, D18 FP98, Ireland</span>
+            <a href="tel:+353838046428" className={footerLink}>
+              +353 83 804 6428
+            </a>
           </address>
-          <LinkedInLink href={LINKEDIN_FOUNDER_URL} className="mt-3">
+          <LinkedInLink href={LINKEDIN_FOUNDER_URL} className={footerLinkedIn}>
             Owen Murray on LinkedIn
           </LinkedInLink>
         </div>
       </div>
 
-      <div className="border-t border-border">
-        <div className="mx-auto flex w-full max-w-312 flex-col gap-3 px-6 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto w-full max-w-312 px-5 sm:px-6">
+        <div className="flex flex-col gap-3 border-t border-ink-foreground/15 py-8 text-[0.8125rem] leading-[1.4] text-brand-soft sm:flex-row sm:items-center sm:justify-between">
           <span>URhired.ie · Company No. 722170, registered in Ireland</span>
-          <div className="flex items-center gap-6">
-            <a href="/privacy-policy" className="transition-colors hover:text-foreground">
+          <div className="flex items-center gap-8">
+            <a href="/privacy-policy" className={footerLink}>
               Privacy Policy
             </a>
-            <a href="/terms-of-use" className="transition-colors hover:text-foreground">
+            <a href="/terms-of-use" className={footerLink}>
               Terms of Use
             </a>
           </div>

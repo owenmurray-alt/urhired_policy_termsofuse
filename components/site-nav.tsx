@@ -1,7 +1,9 @@
 import Image from 'next/image'
 import Link from 'next/link'
 
+import { MobileMenu } from '@/components/mobile-menu'
 import { NavLinks } from '@/components/nav-links'
+import { BOOK_DEMO_URL } from '@/lib/site-links'
 
 export function SiteNav() {
   return (
@@ -9,7 +11,7 @@ export function SiteNav() {
       <div className="px-4 pt-5 sm:px-6">
         <nav
           aria-label="Main"
-          className="mx-auto flex w-full max-w-300 items-center justify-between gap-4 rounded-full bg-ink p-1 text-ink-foreground lg:gap-10"
+          className="relative mx-auto flex w-full max-w-300 items-center justify-between gap-4 rounded-full bg-ink p-1 text-ink-foreground lg:gap-10"
         >
           <Link href="/" className="flex shrink-0 items-center gap-2.5 rounded-full px-3.5 lg:w-35">
             <Image
@@ -28,7 +30,7 @@ export function SiteNav() {
               alt="Neurodiversity infinity symbol"
               width={160}
               height={82}
-              className="hidden size-9.5 shrink-0 object-contain sm:block"
+              className="size-9.5 shrink-0 object-contain"
             />
           </Link>
 
@@ -42,13 +44,14 @@ export function SiteNav() {
               Get the app
             </a>
             <a
-              href="https://calendly.com/owen-murray-urhired/tessa-demo-call"
+              href={BOOK_DEMO_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-14 items-center justify-center rounded-full border border-foreground bg-background px-5 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted sm:w-40"
+              className="hidden h-14 w-40 items-center justify-center rounded-full border border-foreground bg-background px-5 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted sm:inline-flex"
             >
               Book a demo
             </a>
+            <MobileMenu />
           </div>
         </nav>
       </div>

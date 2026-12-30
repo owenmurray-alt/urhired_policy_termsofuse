@@ -2,12 +2,7 @@
 
 import { useEffect, useState } from 'react'
 
-const links = [
-  { label: 'How it works', sectionId: 'how-it-works' },
-  { label: 'For organisations', sectionId: 'who' },
-  { label: 'Impact', sectionId: 'results' },
-  { label: 'Security', sectionId: 'faq' },
-]
+import { navLinks as links } from '@/lib/site-links'
 
 export function NavLinks() {
   const [activeId, setActiveId] = useState<string | null>(null)

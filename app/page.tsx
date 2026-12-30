@@ -2,16 +2,14 @@ import { SiteNav } from '@/components/site-nav'
 import { Hero } from '@/components/hero'
 import { BarrierStats } from '@/components/barrier-stats'
 import { HowItWorks } from '@/components/how-it-works'
-import { TrustStrip } from '@/components/trust-strip'
-import { Packages } from '@/components/packages'
-import { ProductTour } from '@/components/product-tour'
-import { Outcomes } from '@/components/outcomes'
-import { PartnerSteps } from '@/components/partner-steps'
-import { Demo } from '@/components/demo'
-import { Mission } from '@/components/mission'
-import { Testimonial } from '@/components/testimonial'
+import { WhoWeWorkWith } from '@/components/who-we-work-with'
+import { ProgrammeFeatures } from '@/components/programme-features'
+import { Impact } from '@/components/impact'
+import { Principles } from '@/components/principles'
+import { LearnerStories } from '@/components/learner-stories'
 import { Faq } from '@/components/faq'
-import { Cta } from '@/components/cta'
+import { BookDemo } from '@/components/book-demo'
+import { DownloadApp } from '@/components/download-app'
 import { SiteFooter } from '@/components/site-footer'
 
 export default function Page() {
@@ -22,16 +20,14 @@ export default function Page() {
         <Hero />
         <BarrierStats />
         <HowItWorks />
-        <TrustStrip />
-        <Packages />
-        <ProductTour />
-        <Outcomes />
-        <PartnerSteps />
-        <Demo />
-        <Mission />
-        <Testimonial />
+        <WhoWeWorkWith />
+        <ProgrammeFeatures />
+        <Impact />
+        <Principles />
+        <LearnerStories />
         <Faq />
-        <Cta />
+        <BookDemo />
+        <DownloadApp />
       </main>
       <SiteFooter />
     </div>

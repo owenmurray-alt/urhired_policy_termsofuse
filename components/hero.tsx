@@ -9,6 +9,7 @@ import {
   Video,
 } from 'lucide-react'
 
+import { BackedBy } from '@/components/backed-by'
 import { HeroPhones } from '@/components/hero-phones'
 import { PrimaryCta } from '@/components/primary-cta'
 import { BOOK_DEMO_URL } from '@/lib/site-links'
@@ -66,6 +67,7 @@ export function Hero() {
         <PrimaryCta href={BOOK_DEMO_URL} external className="mt-10">
           Book an intro
         </PrimaryCta>
+        <BackedBy className="mt-8" />
         <div className="mt-12 w-full md:mt-16">
           <HeroPhones />
         </div>

@@ -23,7 +23,18 @@ export function SiteNav() {
             />
             <span className="flex shrink-0 flex-col whitespace-nowrap">
               <span className="font-heading text-2xl font-semibold leading-[1.2]">Tessa</span>
-              <span className="text-[0.8125rem] leading-[1.3]">by URHired</span>
+              <span className="flex items-center gap-1.5 text-[0.8125rem] leading-[1.3]">
+                by
+                <span className="inline-flex rounded-md bg-background px-1.5 py-0.5">
+                  <Image
+                    src="/assets/urhired-wordmark.png"
+                    alt="URHired"
+                    width={466}
+                    height={188}
+                    className="h-4.5 w-auto object-contain"
+                  />
+                </span>
+              </span>
             </span>
             <Image
               src="/figma/neurodiversity-infinity.webp"

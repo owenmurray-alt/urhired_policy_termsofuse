@@ -1,5 +1,3 @@
-import Image from 'next/image'
-
 import { pendingContent } from '@/lib/pending-content'
 
 const outcomes = [
@@ -51,45 +49,24 @@ function ConfidenceChart() {
   )
 }
 
-function BackedBy() {
-  return (
-    <p className="flex shrink-0 items-center gap-4">
-      <span className="text-sm leading-[1.4] text-muted-foreground">Backed by</span>
-      <Image
-        src="/assets/enterprise-ireland.png"
-        alt="Enterprise Ireland"
-        width={368}
-        height={152}
-        className="h-12 w-auto rounded-lg object-contain"
-      />
-    </p>
-  )
-}
-
 export function Impact() {
   const showNumbers = pendingContent.outcomeNumbers
   const showChart = pendingContent.confidenceChart
-  const isExpanded = showNumbers || showChart
+  if (!showNumbers && !showChart) return null
 
   return (
-    <section id="results" aria-labelledby="impact-heading" className="bg-background">
+    <section aria-labelledby="impact-heading" className="bg-background">
       <div
         className={`mx-auto grid w-full max-w-312 gap-10 px-5 py-16 sm:px-6 md:py-24 ${
           showChart ? 'lg:grid-cols-[1fr_1.1fr] lg:gap-16' : ''
         }`}
       >
-        <div
-          className={`flex flex-col gap-8 ${
-            isExpanded ? '' : 'md:flex-row md:items-end md:justify-between'
-          }`}
-        >
+        <div className="flex flex-col gap-8">
           <div className="flex flex-col gap-4">
             <p className="text-sm font-semibold leading-[1.4] text-primary">{"Tessa's impact"}</p>
             <h2
               id="impact-heading"
-              className={`font-heading text-3xl font-semibold leading-[1.2] text-ink text-balance md:text-[2.75rem] ${
-                isExpanded ? 'max-w-140' : ''
-              }`}
+              className="max-w-140 font-heading text-3xl font-semibold leading-[1.2] text-ink text-balance md:text-[2.75rem]"
             >
               From practice to a job offer.
             </h2>
@@ -113,8 +90,6 @@ export function Impact() {
               ))}
             </ul>
           ) : null}
-
-          <BackedBy />
         </div>
 
         {showChart ? <ConfidenceChart /> : null}

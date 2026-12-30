@@ -835,7 +835,7 @@ export default function PrivacyPolicyPage() {
           section 16.2, and nowhere else.
         </li>
         <li>
-          <strong>Links that leave the site.</strong> The WhatsApp button, &quot;Book a demo&quot;
+          <strong>Links that leave the site.</strong> The WhatsApp button, &quot;Book an intro&quot;
           (Calendly), LinkedIn, the App Store and Google Play are ordinary links. Nothing is loaded
           from or sent to those services until you click one. After that, their own privacy policies
           apply.
@@ -873,10 +873,10 @@ export default function PrivacyPolicyPage() {
         </table>
       </div>
       <p>
-        <Placeholder>
-          To confirm: data processing agreements with PostHog and Vercel for the website, and the
-          safeguard for any website data processed outside the EEA.
-        </Placeholder>
+        The statements about data processing agreements in section 7 and about transfer safeguards
+        in section 8 are about the app and service, not the website. To ask which agreements and
+        safeguards apply to the website&apos;s providers, write to{' '}
+        <a href="mailto:privacy@urhired.ie">privacy@urhired.ie</a>.
       </p>
 
       <h3>16.6 Legal basis</h3>
@@ -895,11 +895,9 @@ export default function PrivacyPolicyPage() {
             Analytics that store nothing on your device (PostHog before or without &quot;Accept
             all&quot;, and Vercel Web Analytics):
           </strong>{' '}
-          not based on consent, because it runs whichever choice you make.{' '}
-          <Placeholder>
-            To confirm: legitimate interests, Art. 6(1)(f), in understanding how the website is
-            used.
-          </Placeholder>
+          not based on consent, because it runs whichever choice you make. We use it to understand
+          how the website is used. You can object to it by writing to{' '}
+          <a href="mailto:privacy@urhired.ie">privacy@urhired.ie</a> (section 12).
         </li>
       </ul>
 
@@ -936,13 +934,17 @@ export default function PrivacyPolicyPage() {
             <tr>
               <td>Analytics events held by PostHog</td>
               <td>
-                <Placeholder>To confirm: retention period set on our PostHog project</Placeholder>
+                Set by the data retention that applies to our PostHog project, not by a period fixed
+                in this policy. Ask <a href="mailto:privacy@urhired.ie">privacy@urhired.ie</a> for
+                the current period.
               </td>
             </tr>
             <tr>
               <td>Page-view data and request logs held by Vercel</td>
               <td>
-                <Placeholder>To confirm: Vercel&apos;s retention periods for our plan</Placeholder>
+                Set by the retention periods Vercel applies to the plan our account is on, not by a
+                period fixed in this policy. Ask{' '}
+                <a href="mailto:privacy@urhired.ie">privacy@urhired.ie</a> for the current periods.
               </td>
             </tr>
           </tbody>

@@ -63,17 +63,9 @@ export function Hero() {
           </span>
           , and your jobseekers reach the job they deserve sooner.
         </p>
-        <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
-          <PrimaryCta href={BOOK_DEMO_URL} external>
-            Book an intro
-          </PrimaryCta>
-          <a
-            href="#how-it-works"
-            className="inline-flex h-15 items-center justify-center rounded-full border border-foreground bg-background px-8 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted"
-          >
-            See Tessa in action
-          </a>
-        </div>
+        <PrimaryCta href={BOOK_DEMO_URL} external className="mt-10">
+          Book an intro
+        </PrimaryCta>
         <div className="mt-12 w-full md:mt-16">
           <HeroPhones />
         </div>

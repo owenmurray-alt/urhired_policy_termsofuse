@@ -84,7 +84,7 @@ export function MobileMenu() {
             onClick={close}
             className="flex min-h-12 flex-1 items-center justify-center rounded-full bg-background px-5 font-semibold text-foreground transition-colors hover:bg-muted"
           >
-            Book a demo
+            Book an intro
             <span className="sr-only">(opens in a new tab)</span>
           </a>
         </div>

@@ -49,7 +49,7 @@ export function SiteNav() {
               rel="noopener noreferrer"
               className="hidden h-14 w-40 items-center justify-center rounded-full border border-foreground bg-background px-5 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted sm:inline-flex"
             >
-              Book a demo
+              Book an intro
             </a>
             <MobileMenu />
           </div>

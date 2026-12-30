@@ -57,20 +57,15 @@ export function Hero() {
         </h1>
         <p className="mt-6 max-w-190 text-center leading-[1.4] text-foreground text-pretty">
           Tessa gives your jobseekers, including neurodivergent people, the interview practice to
-          show what they can do. Your team gets time back for the human work, and your jobseekers
-          reach the job they deserve sooner.
+          show what they can do.{' '}
+          <span className="marker-highlight font-semibold text-ink">
+            Your team gets time back for the human work
+          </span>
+          , and your jobseekers reach the job they deserve sooner.
         </p>
-        <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
-          <PrimaryCta href={BOOK_DEMO_URL} external>
-            Book a demo
-          </PrimaryCta>
-          <a
-            href="#how-it-works"
-            className="inline-flex h-15 items-center justify-center rounded-full border border-foreground bg-background px-8 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted"
-          >
-            See Tessa in action
-          </a>
-        </div>
+        <PrimaryCta href={BOOK_DEMO_URL} external className="mt-10">
+          Book an intro
+        </PrimaryCta>
         <div className="mt-12 w-full md:mt-16">
           <HeroPhones />
         </div>

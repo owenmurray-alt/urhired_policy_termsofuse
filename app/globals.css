@@ -266,6 +266,23 @@
   box-decoration-break: clone;
 }
 
+/* The negative margin cancels the padding so neighbouring words keep their normal spacing. */
+@utility marker-highlight {
+  --marker: color-mix(in oklab, var(--brand-2) 30%, transparent);
+  background-image: linear-gradient(
+    to bottom,
+    transparent 12%,
+    var(--marker) 12%,
+    var(--marker) 94%,
+    transparent 94%
+  );
+  border-radius: 0.25em;
+  padding-inline: 0.15em;
+  margin-inline: -0.15em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 @utility button-glow {
   border: 2px solid rgb(255 255 255 / 0.9);
   background-color: var(--foreground);

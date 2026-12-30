@@ -1,94 +1,78 @@
 import Image from 'next/image'
+import {
+  Captions,
+  ClipboardList,
+  MessageCircleQuestion,
+  MessagesSquare,
+  Sparkles,
+  Timer,
+  Video,
+} from 'lucide-react'
 
-import { LiveTrackerLink } from '@/components/live-tracker-link'
+import { HeroPhones } from '@/components/hero-phones'
+import { PrimaryCta } from '@/components/primary-cta'
+import { BOOK_DEMO_URL } from '@/lib/site-links'
+
+const floatingTiles = [
+  { Icon: MessagesSquare, position: 'left-[4.9%] top-[212px]' },
+  { Icon: MessageCircleQuestion, position: 'left-[13%] top-[357px] -rotate-8' },
+  { Icon: ClipboardList, position: 'left-[8%] top-[560px]' },
+  { Icon: Video, position: 'left-[16.2%] top-[730px] -rotate-10' },
+  { Icon: Timer, position: 'right-[3.6%] top-[212px]' },
+  { Icon: Captions, position: 'right-[11.7%] top-[357px] rotate-8' },
+  { Icon: null, position: 'right-[7%] top-[562px]' },
+  { Icon: Sparkles, position: 'right-[15%] top-[725px] rotate-10' },
+]
 
 export function Hero() {
   return (
-    <header id="top" className="relative overflow-hidden">
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-brand-soft/40 via-background to-background" />
-      <div className="mx-auto grid w-full max-w-6xl items-center gap-10 px-5 pb-12 pt-10 sm:px-6 md:grid-cols-[1.1fr_0.9fr] md:gap-12 md:py-24">
-        <div>
-          <div className="mb-6 hidden items-center gap-3 md:flex">
-            <span className="inline-flex rounded-xl bg-white px-3 py-2">
+    <header id="top" className="hero-backdrop relative overflow-hidden">
+      <div aria-hidden="true" className="absolute inset-0 mx-auto hidden max-w-360 xl:block">
+        {floatingTiles.map(({ Icon, position }) => (
+          <span
+            key={position}
+            className={`surface-card absolute flex size-22 items-center justify-center rounded-[1.75rem] ${position}`}
+          >
+            {Icon ? (
+              <Icon className="size-9 text-brand-2" strokeWidth={1.75} />
+            ) : (
               <Image
-                src="/assets/urhired-wordmark.png"
-                alt="ur hired"
-                width={150}
-                height={59}
-                className="h-9 w-auto object-contain"
+                src="/figma/neurodiversity-infinity.webp"
+                alt=""
+                width={160}
+                height={82}
+                className="w-11 object-contain"
               />
-            </span>
-            <Image
-              src="/assets/nd-symbol.png"
-              alt="Neurodiversity infinity symbol"
-              width={40}
-              height={40}
-              className="h-8 w-8 object-contain"
-            />
-          </div>
-          <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand-soft/60 px-4 py-1.5 text-xs font-700 uppercase tracking-[0.14em] text-brand">
-            <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-full bg-brand" />
-            AI for good
+            )}
           </span>
-          <h1 className="font-heading text-[2.125rem] font-700 leading-[1.1] tracking-tight text-foreground text-balance sm:text-4xl md:text-5xl">
-            We help organisations unlock neurodivergent talent — at scale.
-          </h1>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground text-pretty sm:text-lg md:mt-6">
-            Deploy Tessa, our AI interview coach, into your programme and give every single person
-            real interview practice — the kind that actually changes lives.
-          </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <a
-              href="https://calendly.com/owen-murray-urhired/tessa-demo-call"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-12 items-center justify-center rounded-full bg-brand px-6 py-3 text-base font-600 text-primary-foreground shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md sm:text-sm"
-            >
-              Book a demo
-            </a>
-            <a
-              href="#partner"
-              className="inline-flex min-h-12 items-center justify-center rounded-full border border-border bg-card px-6 py-3 text-base font-600 text-foreground transition-colors hover:border-brand hover:text-brand sm:text-sm"
-            >
-              See how the pilot works
-            </a>
-          </div>
-          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-border pt-6">
-            <p className="flex items-center gap-3">
-              <span className="font-heading text-4xl font-700 leading-none text-brand">78%</span>
-              <span className="max-w-[11rem] text-sm leading-snug text-muted-foreground">
-                of our users got a job within 6 weeks
-              </span>
-            </p>
-            <div className="flex items-center gap-4">
-              <span className="text-xs font-600 uppercase tracking-[0.14em] text-muted-foreground">
-                Backed by
-              </span>
-              <Image
-                src="/assets/enterprise-ireland.png"
-                alt="Enterprise Ireland"
-                width={185}
-                height={75}
-                className="h-12 w-auto rounded-md object-contain"
-              />
-            </div>
-          </div>
-          <div className="mt-4">
-            <LiveTrackerLink />
-          </div>
-        </div>
+        ))}
+      </div>
 
-        <div className="relative flex justify-center">
-          <div className="absolute inset-0 -z-10 mx-auto my-auto h-64 w-64 rounded-full bg-brand-soft blur-3xl md:h-80 md:w-80" />
-          <Image
-            src="/assets/tessa-body-2.png"
-            alt="Tessa, the URHired AI interview coach"
-            width={520}
-            height={520}
-            priority
-            sizes="(min-width: 768px) 320px, 240px"
-            className="w-full max-w-[15rem] object-contain drop-shadow-2xl md:max-w-xs"
-          />
+      <div className="relative mx-auto flex w-full max-w-312 flex-col items-center px-5 pt-28 sm:px-6 md:pt-32">
+        <h1 className="max-w-272 text-center font-heading text-[2rem] font-semibold leading-[1.15] text-ink text-balance sm:text-5xl lg:text-[3.5rem] xl:text-wrap">
+          <span className="block">Give every jobseeker you support</span>{' '}
+          <span className="block text-primary">
+            <span className="hand-underline">their own AI interview coach.</span>
+          </span>
+        </h1>
+        <p className="mt-6 max-w-190 text-center leading-[1.4] text-foreground text-pretty">
+          Tessa gives your jobseekers, including neurodivergent people, the interview practice to
+          show what they can do. Your team keeps doing the human work, and your jobseekers reach the
+          job they deserve sooner.
+        </p>
+        <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
+          <PrimaryCta href={BOOK_DEMO_URL} external>
+            Book a demo
+          </PrimaryCta>
+          <a
+            href="#how-it-works"
+            className="inline-flex h-15 items-center justify-center rounded-full border border-foreground bg-background px-8 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted"
+          >
+            See Tessa in action
+          </a>
+        </div>
+        <div className="mt-12 w-full md:mt-16">
+          <HeroPhones />
         </div>
       </div>
     </header>

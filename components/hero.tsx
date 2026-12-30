@@ -50,7 +50,10 @@ export function Hero() {
 
       <div className="relative mx-auto flex w-full max-w-312 flex-col items-center px-5 pt-28 sm:px-6 md:pt-32">
         <h1 className="max-w-272 text-center font-heading text-[2rem] font-semibold leading-[1.15] text-ink text-balance sm:text-5xl lg:text-[3.5rem] xl:text-wrap">
-          Interview coaching your jobseekers <span className="text-primary">can actually use</span>
+          <span className="block">Give every jobseeker you support</span>{' '}
+          <span className="block text-primary">
+            <span className="hand-underline">their own AI interview coach.</span>
+          </span>
         </h1>
         <p className="mt-6 max-w-190 text-center leading-[1.4] text-foreground text-pretty">
           Tessa is an AI interview coach for neurodivergent and underserved jobseekers, delivered

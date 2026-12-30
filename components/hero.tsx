@@ -56,8 +56,9 @@ export function Hero() {
           </span>
         </h1>
         <p className="mt-6 max-w-190 text-center leading-[1.4] text-foreground text-pretty">
-          Tessa is an AI interview coach for neurodivergent and underserved jobseekers, delivered
-          through the organisations that support them.
+          Tessa helps organisations support jobseekers, including neurodivergent people, into work.
+          It works alongside your team, giving extra interview practice so people can reach the job
+          they deserve, sooner.
         </p>
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
           <PrimaryCta href={BOOK_DEMO_URL} external>

@@ -65,7 +65,7 @@ export function Hero() {
         </p>
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
           <PrimaryCta href={BOOK_DEMO_URL} external>
-            Book a demo
+            Book an intro
           </PrimaryCta>
           <a
             href="#how-it-works"

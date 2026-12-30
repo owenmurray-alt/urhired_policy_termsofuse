@@ -63,7 +63,7 @@ export function SiteFooter() {
                 rel="noopener noreferrer"
                 className={footerLink}
               >
-                Book a demo
+                Book an intro
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
             </li>

@@ -4,5 +4,4 @@ export const navLinks = [
   { label: 'How it works', sectionId: 'how-it-works' },
   { label: 'For organisations', sectionId: 'who' },
   { label: 'Impact', sectionId: 'results' },
-  { label: 'Security', sectionId: 'faq' },
 ]

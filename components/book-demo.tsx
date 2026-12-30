@@ -13,13 +13,13 @@ export function BookDemo() {
               id="book-heading"
               className="font-heading text-[2rem] font-semibold leading-[1.2] text-ink"
             >
-              Book a demo
+              Book an intro
             </h2>
             <p className="text-sm leading-[1.4] text-muted-foreground text-pretty">
               Talk to Tessa. See how Tessa fits your programme.
             </p>
             <PrimaryCta href={BOOK_DEMO_URL} external className="mt-3">
-              Book a demo
+              Book an intro
             </PrimaryCta>
           </div>
           <CalendarArt />

@@ -26,7 +26,7 @@ const faqs: { question: string; answer: string; link?: { href: string; label: st
   {
     question: 'How is Tessa priced?',
     answer:
-      'Every learner gets a personal interview coach, ready whenever they want to practise, with no extra staff hours from your team. We shape a plan around your programme and the number of learners. Book a demo and see what Tessa could do for them.',
+      'Every learner gets a personal interview coach, ready whenever they want to practise, with no extra staff hours from your team. We shape a plan around your programme and the number of learners. Book an intro and see what Tessa could do for them.',
   },
   {
     question: 'Is Tessa suitable for neurodivergent learners?',

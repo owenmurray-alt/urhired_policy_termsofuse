@@ -1,5 +1,6 @@
 import Image from 'next/image'
 
+import { CookieSettingsButton } from '@/components/cookie-settings-button'
 import {
   LINKEDIN_COMPANY_URL,
   LINKEDIN_FOUNDER_URL,
@@ -91,15 +92,16 @@ export function SiteFooter() {
       </div>
 
       <div className="mx-auto w-full max-w-312 px-5 sm:px-6">
-        <div className="flex flex-col gap-3 border-t border-ink-foreground/15 py-8 text-[0.8125rem] leading-[1.4] text-brand-soft sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-3 border-t border-ink-foreground/15 py-8 pr-16 text-[0.8125rem] md:pr-20 2xl:pr-0 leading-[1.4] text-brand-soft sm:flex-row sm:items-center sm:justify-between">
           <span>URhired.ie · Company No. 722170, registered in Ireland</span>
-          <div className="flex items-center gap-8">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <a href="/privacy-policy" className={footerLink}>
               Privacy Policy
             </a>
             <a href="/terms-of-use" className={footerLink}>
               Terms of Use
             </a>
+            <CookieSettingsButton className={footerLink} />
           </div>
         </div>
       </div>

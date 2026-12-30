@@ -1,11 +1,12 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 const STORAGE_KEY = 'urhired-cookie-consent'
 const CONSENT_DAYS = 180
 
 export const CONSENT_CHANGE_EVENT = 'urhired-cookie-consent-change'
+export const CONSENT_OPEN_EVENT = 'urhired-cookie-consent-open'
 
 type ConsentValue = 'all' | 'necessary'
 
@@ -43,17 +44,31 @@ function writeConsent(value: ConsentValue) {
 
 export function CookieConsent() {
   const [visible, setVisible] = useState(false)
+  const dialogRef = useRef<HTMLDivElement>(null)
+  const focusOnOpen = useRef(false)
 
   useEffect(() => {
     if (!readConsent()) {
       setVisible(true)
     }
+
+    const reopen = () => {
+      focusOnOpen.current = true
+      setVisible(true)
+      dialogRef.current?.focus()
+    }
+    window.addEventListener(CONSENT_OPEN_EVENT, reopen)
+    return () => window.removeEventListener(CONSENT_OPEN_EVENT, reopen)
   }, [])
 
   useEffect(() => {
     const root = document.documentElement
     if (visible) {
       root.dataset.cookieBanner = 'open'
+      if (focusOnOpen.current) {
+        focusOnOpen.current = false
+        dialogRef.current?.focus()
+      }
     } else {
       delete root.dataset.cookieBanner
     }
@@ -72,6 +87,8 @@ export function CookieConsent() {
 
   return (
     <div
+      ref={dialogRef}
+      tabIndex={-1}
       role="dialog"
       aria-modal="false"
       aria-labelledby="cookie-consent-title"

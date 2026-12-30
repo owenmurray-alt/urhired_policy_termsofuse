@@ -1,8 +1,8 @@
 export function Demo() {
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 py-16 md:py-24">
+    <section className="mx-auto w-full max-w-312 px-6 py-16 md:py-24">
       <div className="mx-auto max-w-2xl text-center">
-        <h2 className="font-heading text-3xl font-700 tracking-tight text-foreground text-balance md:text-4xl">
+        <h2 className="font-heading text-3xl font-semibold tracking-tight text-foreground text-balance md:text-4xl">
           See what your cohort would use.
         </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground text-pretty">

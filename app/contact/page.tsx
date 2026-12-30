@@ -15,14 +15,14 @@ export default function ContactPage() {
   return (
     <div className="min-h-dvh bg-background">
       <SiteNav />
-      <main className="mx-auto w-full max-w-6xl px-6 py-16 md:py-24">
+      <main className="mx-auto w-full max-w-312 px-6 pb-16 pt-32 md:pb-24 md:pt-40">
         <a
           href="/"
-          className="text-sm font-500 text-muted-foreground transition-colors hover:text-foreground"
+          className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           &larr; Back to home
         </a>
-        <h1 className="mt-6 font-heading text-4xl font-700 tracking-tight text-balance md:text-5xl">
+        <h1 className="mt-6 font-heading text-4xl font-semibold tracking-tight text-balance md:text-5xl">
           Get in touch
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground text-pretty">
@@ -36,7 +36,7 @@ export default function ContactPage() {
 
           <div className="flex flex-col gap-8">
             <div>
-              <h2 className="font-heading text-sm font-600 uppercase tracking-wider text-foreground">
+              <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
                 Book a call
               </h2>
               <p className="mt-3 leading-relaxed text-muted-foreground">
@@ -46,14 +46,14 @@ export default function ContactPage() {
                 href="https://calendly.com/owen-murray-urhired/tessa-demo-call"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center justify-center rounded-full bg-brand px-5 py-2.5 text-sm font-600 text-primary-foreground shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+                className="mt-4 inline-flex items-center justify-center rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
               >
                 Book a demo
               </a>
             </div>
 
             <div>
-              <h2 className="font-heading text-sm font-600 uppercase tracking-wider text-foreground">
+              <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
                 Email
               </h2>
               <div className="mt-3 flex flex-col gap-2 text-muted-foreground">
@@ -73,7 +73,7 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <h2 className="font-heading text-sm font-600 uppercase tracking-wider text-foreground">
+              <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
                 Phone
               </h2>
               <a
@@ -85,7 +85,7 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <h2 className="font-heading text-sm font-600 uppercase tracking-wider text-foreground">
+              <h2 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
                 Address
               </h2>
               <address className="mt-3 not-italic leading-relaxed text-muted-foreground">

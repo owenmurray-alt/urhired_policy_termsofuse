@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Inter, Poppins } from 'next/font/google'
+import { Fraunces, Inter } from 'next/font/google'
 import { CookieConsent } from '@/components/cookie-consent'
 import { PostHogProvider } from '@/components/posthog-provider'
 import { WhatsAppButton } from '@/components/whatsapp-button'
@@ -8,14 +8,14 @@ import './globals.css'
 
 const inter = Inter({
   subsets: ['latin'],
-  weight: ['400', '500', '600'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-inter',
 })
 
-const poppins = Poppins({
+const fraunces = Fraunces({
   subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-poppins',
+  weight: ['400', '600', '700'],
+  variable: '--font-fraunces',
 })
 
 const siteUrl = 'https://www.urhired.ie'
@@ -98,8 +98,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'dark',
-  themeColor: '#09080e',
+  colorScheme: 'light',
+  themeColor: '#ffffff',
 }
 
 const jsonLd = {
@@ -158,7 +158,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${poppins.variable} bg-background`}>
+    <html lang="en" className={`${inter.variable} ${fraunces.variable} bg-background`}>
       <body className="font-sans antialiased">
         <script
           type="application/ld+json"

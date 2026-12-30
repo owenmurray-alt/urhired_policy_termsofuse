@@ -1,52 +1,57 @@
 import Image from 'next/image'
+import Link from 'next/link'
+
+import { NavLinks } from '@/components/nav-links'
 
 export function SiteNav() {
   return (
-    <nav className="sticky top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-6 md:py-4">
-        <a href="#top" className="flex items-center gap-3">
-          <span className="inline-flex rounded-lg bg-white px-2.5 py-1.5">
-            <Image
-              src="/assets/urhired-wordmark.png"
-              alt="ur hired"
-              width={110}
-              height={43}
-              className="h-6 w-auto object-contain"
-            />
-          </span>
-          <Image
-            src="/assets/nd-symbol.png"
-            alt="Neurodiversity infinity symbol"
-            width={28}
-            height={28}
-            className="h-6 w-6 object-contain"
-          />
-        </a>
-
-        <div className="hidden items-center gap-8 text-sm font-500 text-muted-foreground md:flex">
-          <a href="#partner" className="transition-colors hover:text-foreground">
-            How we partner
-          </a>
-          <a href="#who" className="transition-colors hover:text-foreground">
-            Who we work with
-          </a>
-          <a href="#about" className="transition-colors hover:text-foreground">
-            About
-          </a>
-          <a href="/contact" className="transition-colors hover:text-foreground">
-            Contact
-          </a>
-        </div>
-
-        <a
-          href="https://calendly.com/owen-murray-urhired/tessa-demo-call"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center justify-center rounded-full bg-brand px-5 py-2.5 text-sm font-600 text-primary-foreground shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+    <div className="sticky top-0 z-50 h-0">
+      <div className="px-4 pt-5 sm:px-6">
+        <nav
+          aria-label="Main"
+          className="mx-auto flex w-full max-w-300 items-center justify-between gap-4 rounded-full bg-ink p-1 text-ink-foreground lg:gap-10"
         >
-          Book a demo
-        </a>
+          <Link href="/" className="flex shrink-0 items-center gap-2.5 rounded-full px-3.5 lg:w-35">
+            <Image
+              src="/figma/tessa-avatar.webp"
+              alt=""
+              width={176}
+              height={166}
+              className="size-11 shrink-0 rounded-full object-cover"
+            />
+            <span className="flex shrink-0 flex-col whitespace-nowrap">
+              <span className="font-heading text-2xl font-semibold leading-[1.2]">Tessa</span>
+              <span className="text-[0.8125rem] leading-[1.3]">by URHired</span>
+            </span>
+            <Image
+              src="/figma/neurodiversity-infinity.webp"
+              alt="Neurodiversity infinity symbol"
+              width={160}
+              height={82}
+              className="hidden size-9.5 shrink-0 object-contain sm:block"
+            />
+          </Link>
+
+          <NavLinks />
+
+          <div className="flex shrink-0 items-center gap-2.5">
+            <a
+              href="/#get-the-app"
+              className="hidden items-center rounded-full border border-ink-foreground px-5.5 py-3.5 text-sm font-semibold leading-[1.4] transition-colors hover:bg-ink-foreground hover:text-ink md:inline-flex"
+            >
+              Get the app
+            </a>
+            <a
+              href="https://calendly.com/owen-murray-urhired/tessa-demo-call"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-14 items-center justify-center rounded-full border border-foreground bg-background px-5 text-[1.0625rem] font-semibold leading-[1.2] text-foreground transition-colors hover:bg-muted sm:w-40"
+            >
+              Book a demo
+            </a>
+          </div>
+        </nav>
       </div>
-    </nav>
+    </div>
   )
 }

@@ -54,7 +54,7 @@ export function Faq() {
         }}
       />
       <div className="text-center">
-        <h2 className="font-heading text-3xl font-700 tracking-tight text-foreground text-balance md:text-4xl">
+        <h2 className="font-heading text-3xl font-semibold tracking-tight text-foreground text-balance md:text-4xl">
           Frequently asked questions
         </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground text-pretty">
@@ -68,7 +68,7 @@ export function Faq() {
             key={faq.question}
             className="group rounded-2xl border border-border bg-card px-6 shadow-sm transition-shadow open:shadow-md"
           >
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-heading text-lg font-600 text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded-xl [&::-webkit-details-marker]:hidden">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-heading text-lg font-semibold text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded-xl [&::-webkit-details-marker]:hidden">
               <span className="text-pretty">{faq.question}</span>
               <svg
                 width="20"
@@ -91,7 +91,7 @@ export function Faq() {
               {faq.link ? (
                 <Link
                   href={faq.link.href}
-                  className="mt-3 inline-block text-sm font-600 text-brand underline-offset-4 hover:underline"
+                  className="mt-3 inline-block text-sm font-semibold text-brand underline-offset-4 hover:underline"
                 >
                   {faq.link.label}
                 </Link>

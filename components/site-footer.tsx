@@ -8,11 +8,11 @@ import {
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border bg-secondary/40">
-      <div className="mx-auto grid w-full max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1.6fr_1fr_1fr]">
+    <footer className="border-t border-border bg-secondary">
+      <div className="mx-auto grid w-full max-w-312 gap-10 px-6 py-14 md:grid-cols-[1.6fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-3">
-            <span className="inline-flex rounded-lg bg-white px-2.5 py-1.5">
+            <span className="inline-flex rounded-lg bg-card px-2.5 py-1.5">
               <Image
                 src="/assets/urhired-wordmark.png"
                 alt="ur hired"
@@ -39,14 +39,14 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h4 className="font-heading text-sm font-600 uppercase tracking-wider text-foreground">
+          <h4 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
             Company
           </h4>
           <div className="mt-4 flex flex-col gap-3 text-sm text-muted-foreground">
-            <a href="#about" className="transition-colors hover:text-foreground">
+            <a href="/#about" className="transition-colors hover:text-foreground">
               About
             </a>
-            <a href="#who" className="transition-colors hover:text-foreground">
+            <a href="/#who" className="transition-colors hover:text-foreground">
               Who we work with
             </a>
             <a href="/contact" className="transition-colors hover:text-foreground">
@@ -64,7 +64,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h4 className="font-heading text-sm font-600 uppercase tracking-wider text-foreground">
+          <h4 className="font-heading text-sm font-semibold uppercase tracking-wider text-foreground">
             Contact
           </h4>
           <address className="mt-4 text-sm not-italic leading-relaxed text-muted-foreground">
@@ -83,7 +83,7 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-border">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-6 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto flex w-full max-w-312 flex-col gap-3 px-6 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <span>URhired.ie · Company No. 722170, registered in Ireland</span>
           <div className="flex items-center gap-6">
             <a href="/privacy-policy" className="transition-colors hover:text-foreground">

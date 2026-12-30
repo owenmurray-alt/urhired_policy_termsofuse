@@ -28,8 +28,8 @@ export function ContactForm() {
   }
 
   const fieldClass =
-    'w-full rounded-xl border border-border bg-secondary/40 px-4 py-3 text-foreground placeholder:text-muted-foreground/70 transition-colors focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30'
-  const labelClass = 'text-sm font-500 text-foreground'
+    'w-full rounded-xl border border-muted-foreground/70 bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground transition-colors focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30'
+  const labelClass = 'text-sm font-medium text-foreground'
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-5">
@@ -98,7 +98,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-600 text-primary-foreground shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+        className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
       >
         Send message
       </button>

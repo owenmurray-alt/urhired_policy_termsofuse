@@ -6,7 +6,7 @@ export function Testimonial() {
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-8 px-6 py-16 text-center md:py-24">
         <h2
           id="testimonial-heading"
-          className="text-sm font-600 uppercase tracking-widest text-primary"
+          className="text-sm font-semibold uppercase tracking-widest text-primary"
         >
           In their words
         </h2>
@@ -15,7 +15,7 @@ export function Testimonial() {
           <div className="flex flex-col items-center gap-3">
             <div className="flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2">
               <GoogleLogo className="size-5" />
-              <span className="text-sm font-600 text-foreground">Google Play review</span>
+              <span className="text-sm font-semibold text-foreground">Google Play review</span>
             </div>
           <div className="flex items-center gap-1" role="img" aria-label="Rated 5 out of 5 stars">
             {Array.from({ length: 5 }).map((_, i) => (
@@ -24,14 +24,14 @@ export function Testimonial() {
           </div>
           </div>
 
-          <blockquote className="font-heading text-2xl font-600 leading-snug tracking-tight text-foreground text-balance md:text-3xl">
+          <blockquote className="font-heading text-2xl font-semibold leading-snug tracking-tight text-foreground text-balance md:text-3xl">
             {
               '“I wanted an app that could build my interview confidence and work with my neurodivergent communication style. Tessa did both, asking me great questions and preparing me for interviews. Loved the helpful job reminders too. The practice meant I got the job I wanted!”'
             }
           </blockquote>
 
           <figcaption className="flex flex-col items-center gap-1">
-            <span className="font-600 text-foreground">Louise</span>
+            <span className="font-semibold text-foreground">Louise</span>
             <span className="text-sm text-muted-foreground">Tessa user, reviewed on Google Play</span>
           </figcaption>
         </figure>

@@ -1,13 +1,15 @@
 import { SiteNav } from '@/components/site-nav'
 import { Hero } from '@/components/hero'
-import { Mission } from '@/components/mission'
-import { Impact } from '@/components/impact'
+import { BarrierStats } from '@/components/barrier-stats'
+import { HowItWorks } from '@/components/how-it-works'
+import { TrustStrip } from '@/components/trust-strip'
+import { Packages } from '@/components/packages'
+import { ProductTour } from '@/components/product-tour'
 import { Outcomes } from '@/components/outcomes'
 import { PartnerSteps } from '@/components/partner-steps'
 import { Demo } from '@/components/demo'
-import { ProductTour } from '@/components/product-tour'
+import { Mission } from '@/components/mission'
 import { Testimonial } from '@/components/testimonial'
-import { Packages } from '@/components/packages'
 import { Faq } from '@/components/faq'
 import { Cta } from '@/components/cta'
 import { SiteFooter } from '@/components/site-footer'
@@ -18,22 +20,16 @@ export default function Page() {
       <SiteNav />
       <main>
         <Hero />
-        <div className="border-y border-border bg-card">
-          <div className="mx-auto w-full max-w-6xl px-6 py-6">
-            <p className="text-center text-sm font-500 text-muted-foreground text-pretty">
-              Deployed by employability programmes, education providers and community organisations
-              worldwide.
-            </p>
-          </div>
-        </div>
+        <BarrierStats />
+        <HowItWorks />
+        <TrustStrip />
+        <Packages />
+        <ProductTour />
         <Outcomes />
-        <Testimonial />
-        <Mission />
-        <Impact />
         <PartnerSteps />
         <Demo />
-        <ProductTour />
-        <Packages />
+        <Mission />
+        <Testimonial />
         <Faq />
         <Cta />
       </main>

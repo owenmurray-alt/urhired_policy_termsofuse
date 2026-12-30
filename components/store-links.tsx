@@ -17,9 +17,12 @@ const stores = [
 
 export function StoreLinks() {
   return (
-    <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+    <div
+      id="get-the-app"
+      className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between"
+    >
       <div className="flex flex-col gap-1">
-        <h3 className="font-heading text-xl font-600 text-foreground">
+        <h3 className="font-heading text-xl font-semibold text-foreground">
           Get Tessa: AI Interview Coach
         </h3>
         <p className="text-sm leading-relaxed text-muted-foreground">
@@ -46,7 +49,7 @@ export function StoreLinks() {
               </svg>
               <span className="flex flex-col text-left leading-tight">
                 <span className="text-sm text-muted-foreground">{store.prefix}</span>
-                <span className="font-heading text-base font-600">{store.name}</span>
+                <span className="font-heading text-base font-semibold">{store.name}</span>
               </span>
               <span className="sr-only">(opens in a new tab)</span>
             </a>

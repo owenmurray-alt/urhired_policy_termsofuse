@@ -77,11 +77,11 @@ export function CookieConsent() {
       aria-labelledby="cookie-consent-title"
       className="fixed inset-x-0 bottom-0 z-[100] border-t border-border bg-secondary/95 backdrop-blur supports-[backdrop-filter]:bg-secondary/80"
     >
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-5 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-4 sm:px-6 md:flex-row md:items-center md:justify-between md:gap-6 md:py-6">
+      <div className="mx-auto flex w-full max-w-312 flex-col gap-4 px-5 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-4 sm:px-6 md:flex-row md:items-center md:justify-between md:gap-6 md:py-6">
         <div className="max-w-3xl">
           <h2
             id="cookie-consent-title"
-            className="font-heading text-base font-600 text-foreground md:text-lg"
+            className="font-heading text-base font-semibold text-foreground md:text-lg"
           >
             Cookies on this site
           </h2>
@@ -98,7 +98,7 @@ export function CookieConsent() {
             </span>
             <a
               href="/privacy-policy"
-              className="font-500 text-foreground underline underline-offset-4 transition-colors hover:text-primary"
+              className="font-medium text-foreground underline underline-offset-4 transition-colors hover:text-primary"
             >
               Privacy Policy
             </a>
@@ -110,14 +110,14 @@ export function CookieConsent() {
           <button
             type="button"
             onClick={() => handleChoice('all')}
-            className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-4 py-2.5 text-sm font-600 text-primary-foreground transition-colors hover:bg-primary/90 md:px-6 md:py-3"
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 md:px-6 md:py-3"
           >
             Accept all
           </button>
           <button
             type="button"
             onClick={() => handleChoice('necessary')}
-            className="inline-flex min-h-11 items-center justify-center rounded-full border border-border bg-transparent px-4 py-2.5 text-sm font-600 text-foreground transition-colors hover:bg-foreground/10 md:px-6 md:py-3"
+            className="inline-flex min-h-11 items-center justify-center rounded-full border border-border bg-transparent px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-foreground/10 md:px-6 md:py-3"
           >
             <span className="md:hidden">Necessary only</span>
             <span className="hidden md:inline">Only strictly necessary</span>

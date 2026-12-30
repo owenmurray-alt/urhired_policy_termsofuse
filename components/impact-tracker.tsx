@@ -37,7 +37,7 @@ const syncTimeFormat = new Intl.DateTimeFormat('en-IE', {
 
 const chartConfig = {
   value: { label: 'Result', color: 'var(--primary)' },
-  highlight: { label: 'Highlight', color: 'var(--accent)' },
+  highlight: { label: 'Highlight', color: 'var(--brand-2)' },
 } satisfies ChartConfig
 
 function subscribeToMotionPreference(onChange: () => void) {
@@ -133,14 +133,14 @@ export function ImpactTracker() {
     <div ref={panelRef} className="overflow-hidden rounded-3xl border border-border bg-card">
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b border-border px-6 py-4 md:px-8">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <p className="text-sm font-600 uppercase tracking-widest text-foreground">
+          <p className="text-sm font-semibold uppercase tracking-widest text-foreground">
             Tessa impact tracker
           </p>
           {live ? (
-            <p className="flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-sm font-600 uppercase tracking-widest text-accent">
+            <p className="flex items-center gap-2 rounded-full border border-success/40 bg-success-soft px-3 py-1 text-sm font-semibold uppercase tracking-widest text-success-foreground">
               <span
                 aria-hidden="true"
-                className={`size-2 rounded-full bg-accent motion-reduce:animate-none ${
+                className={`size-2 rounded-full bg-success motion-reduce:animate-none ${
                   isPaused ? '' : 'animate-pulse'
                 }`}
               />
@@ -167,7 +167,7 @@ export function ImpactTracker() {
       {live && liveFigures.length > 0 ? (
         <div className="flex flex-col gap-6 border-b border-border px-6 py-8 md:px-8">
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-            <h3 className="font-heading text-lg font-600 text-foreground">Right now</h3>
+            <h3 className="font-heading text-lg font-semibold text-foreground">Right now</h3>
             <p className="text-sm text-muted-foreground">
               Synced at{' '}
               <time dateTime={live.syncedAt} className="tabular-nums text-foreground">
@@ -182,7 +182,7 @@ export function ImpactTracker() {
                 <dt className="max-w-48 text-sm leading-snug text-muted-foreground">
                   {figure.label}
                 </dt>
-                <dd className="font-heading text-5xl font-700 leading-none tracking-tight text-accent tabular-nums">
+                <dd className="font-heading text-5xl font-semibold leading-none tracking-tight text-success-foreground tabular-nums">
                   <span aria-hidden="true">
                     {Math.round(figure.value * progress).toLocaleString('en-IE')}
                   </span>
@@ -196,7 +196,7 @@ export function ImpactTracker() {
 
       <div className="flex flex-col md:flex-row">
         <div className="flex flex-col gap-6 border-b border-border px-6 py-8 md:w-5/12 md:border-b-0 md:border-r md:px-8">
-          <h3 className="font-heading text-lg font-600 text-foreground">Job outcomes</h3>
+          <h3 className="font-heading text-lg font-semibold text-foreground">Job outcomes</h3>
           <div className="grid flex-1 place-items-center *:col-start-1 *:row-start-1">
             <ChartContainer
               config={chartConfig}
@@ -228,7 +228,7 @@ export function ImpactTracker() {
             <p className="flex flex-col items-center gap-2 text-center">
               <span
                 aria-hidden="true"
-                className="font-heading text-6xl font-700 leading-none tracking-tight text-primary tabular-nums"
+                className="font-heading text-6xl font-semibold leading-none tracking-tight text-primary tabular-nums"
               >
                 {hiredPercent}%
               </span>
@@ -241,7 +241,7 @@ export function ImpactTracker() {
         </div>
 
         <div className="flex flex-col gap-6 px-6 py-8 md:flex-1 md:px-8">
-          <h3 className="font-heading text-lg font-600 text-foreground">Totals to date</h3>
+          <h3 className="font-heading text-lg font-semibold text-foreground">Totals to date</h3>
           <ChartContainer
             config={chartConfig}
             role="img"

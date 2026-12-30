@@ -4,7 +4,7 @@ import { LINKEDIN_FOUNDER_URL, LinkedInLink } from "@/components/linkedin-link"
 
 export function Mission() {
   return (
-    <section id="about" className="mx-auto w-full max-w-6xl px-6 py-16 md:py-24">
+    <section id="about" className="mx-auto w-full max-w-312 px-6 py-16 md:py-24">
       <div className="mx-auto flex max-w-5xl flex-col gap-10 md:flex-row md:items-center md:gap-14">
         <figure className="mx-auto w-56 shrink-0 md:mx-0 md:w-72">
           <Image
@@ -17,7 +17,7 @@ export function Mission() {
           />
         </figure>
         <div className="flex-1">
-          <h2 className="font-heading text-3xl font-700 leading-tight tracking-tight text-foreground text-balance md:text-4xl">
+          <h2 className="font-heading text-3xl font-semibold leading-tight tracking-tight text-foreground text-balance md:text-4xl">
             Built by someone who&apos;s screened thousands of interviews.
           </h2>
           <div className="mt-8 flex flex-col gap-5 text-lg leading-relaxed text-muted-foreground">
@@ -31,7 +31,7 @@ export function Mission() {
               Tessa gives your team a way to put every single person in your programme through real,
               repeatable interview practice — without adding another session to your staff&apos;s caseload.
             </p>
-            <p className="font-heading text-base font-600 text-foreground">
+            <p className="font-heading text-base font-semibold text-foreground">
               — Owen Murray, Founder, URHired
             </p>
             <LinkedInLink href={LINKEDIN_FOUNDER_URL} className="self-start">

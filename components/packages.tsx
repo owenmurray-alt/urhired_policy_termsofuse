@@ -33,9 +33,9 @@ const packages = [
 
 export function Packages() {
   return (
-    <section id="who" className="mx-auto w-full max-w-6xl px-6 py-16 md:py-24">
+    <section id="who" className="mx-auto w-full max-w-312 px-6 py-16 md:py-24">
       <div className="mx-auto max-w-2xl text-center">
-        <h2 className="font-heading text-3xl font-700 tracking-tight text-foreground text-balance md:text-4xl">
+        <h2 className="font-heading text-3xl font-semibold tracking-tight text-foreground text-balance md:text-4xl">
           Who we work with
         </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground text-pretty">
@@ -50,8 +50,8 @@ export function Packages() {
             key={pkg.title}
             className="flex flex-col rounded-3xl border border-border bg-card p-8 shadow-sm transition-shadow hover:shadow-md"
           >
-            <p className="text-xs font-600 uppercase tracking-wider text-brand">{pkg.tier}</p>
-            <h3 className="mt-3 font-heading text-xl font-600 text-foreground">{pkg.title}</h3>
+            <p className="text-xs font-semibold uppercase tracking-wider text-brand">{pkg.tier}</p>
+            <h3 className="mt-3 font-heading text-xl font-semibold text-foreground">{pkg.title}</h3>
             <p className="mt-3 leading-relaxed text-muted-foreground">{pkg.body}</p>
             <ul className="mt-6 space-y-3 border-t border-border pt-6">
               {pkg.bullets.map((bullet) => (

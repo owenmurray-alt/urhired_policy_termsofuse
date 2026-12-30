@@ -4,14 +4,14 @@ import { StoreLinks } from '@/components/store-links'
 export function Outcomes() {
   return (
     <section id="results" aria-labelledby="results-heading" className="bg-background">
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-6 py-16 md:py-24">
+      <div className="mx-auto flex w-full max-w-312 flex-col gap-10 px-6 py-16 md:py-24">
         <div className="flex max-w-3xl flex-col gap-4">
-          <p className="text-sm font-600 uppercase tracking-widest text-primary">
+          <p className="text-sm font-semibold uppercase tracking-widest text-primary">
             Tessa changing lives
           </p>
           <h2
             id="results-heading"
-            className="font-heading text-3xl font-700 leading-tight tracking-tight text-foreground text-balance md:text-4xl"
+            className="font-heading text-3xl font-semibold leading-tight tracking-tight text-foreground text-balance md:text-4xl"
           >
             From practice to a job offer.
           </h2>

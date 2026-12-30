@@ -57,8 +57,8 @@ export function Hero() {
         </h1>
         <p className="mt-6 max-w-190 text-center leading-[1.4] text-foreground text-pretty">
           Tessa gives your jobseekers, including neurodivergent people, the interview practice to
-          show what they can do. Your team keeps doing the human work, and your jobseekers reach the
-          job they deserve sooner.
+          show what they can do. Your team gets time back for the human work, and your jobseekers
+          reach the job they deserve sooner.
         </p>
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
           <PrimaryCta href={BOOK_DEMO_URL} external>

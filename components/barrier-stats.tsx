@@ -1,22 +1,22 @@
-import Image from 'next/image'
+import { Briefcase, MessagesSquare, Users } from 'lucide-react'
 
 import { SectionHeader } from '@/components/section-header'
 
 const stats = [
   {
-    icon: '/figma/icon-feather-infinity.svg',
-    value: '15–20%',
-    label: 'of people are estimated to be neurodivergent.',
+    Icon: Briefcase,
+    value: '78%',
+    label: 'of our users got a job within 6 weeks.',
   },
   {
-    icon: '/figma/icon-feather-briefcase.svg',
-    value: '3 in 10',
-    label: 'working-age autistic people are in employment.',
+    Icon: Users,
+    value: '628',
+    label: 'jobseekers helped.',
   },
   {
-    icon: '/figma/icon-feather-user.svg',
-    value: '50%',
-    label: 'of managers would be uncomfortable hiring or managing a neurodivergent person.',
+    Icon: MessagesSquare,
+    value: '1,342',
+    label: 'successful interviews.',
   },
 ]
 
@@ -36,18 +36,13 @@ export function BarrierStats() {
         />
 
         <ul className="grid w-full gap-5 md:grid-cols-3">
-          {stats.map((stat) => (
-            <li
-              key={stat.value}
-              className="surface-card flex flex-col gap-3.5 rounded-[2rem] px-6 py-7"
-            >
+          {stats.map(({ Icon, value, label }) => (
+            <li key={value} className="surface-card flex flex-col gap-3.5 rounded-[2rem] px-6 py-7">
               <span className="flex size-14 items-center justify-center rounded-[1.125rem] border-[1.5px] border-card bg-secondary shadow-tile">
-                <Image src={stat.icon} alt="" width={28} height={28} className="size-7" />
+                <Icon aria-hidden="true" className="size-7 text-primary" />
               </span>
-              <p className="font-heading text-[2rem] font-semibold leading-[1.2] text-ink">
-                {stat.value}
-              </p>
-              <p className="font-medium leading-[1.4] text-muted-foreground">{stat.label}</p>
+              <p className="font-heading text-[2rem] font-semibold leading-[1.2] text-ink">{value}</p>
+              <p className="font-medium leading-[1.4] text-muted-foreground">{label}</p>
             </li>
           ))}
         </ul>

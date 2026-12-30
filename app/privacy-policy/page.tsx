@@ -4,7 +4,7 @@ import { LegalPage } from '@/components/legal-page'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'How URHired Limited collects, uses and protects your data when you use the Tessa app and service.',
+    'How URHired Limited collects, uses and protects your data when you use the Tessa app, the service behind it and the urhired.ie website.',
   alternates: { canonical: '/privacy-policy' },
   openGraph: { url: '/privacy-policy' },
 }
@@ -15,10 +15,11 @@ function Placeholder({ children }: { children: React.ReactNode }) {
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage title="Privacy Policy" lastUpdated="17 September 2026">
+    <LegalPage title="Privacy Policy" lastUpdated="30 December 2026">
       <p className="lead">
-        Version 1.0. This policy covers the Tessa mobile app for iPhone, iPad and Android, and the
-        service behind it at api.urhired.ie.
+        Version 1.1. This policy covers the Tessa mobile app for iPhone, iPad and Android, the
+        service behind it at api.urhired.ie, and the urhired.ie website. Section 16 describes the
+        website. The other sections describe the app and service unless they say otherwise.
       </p>
 
       <hr />
@@ -62,6 +63,12 @@ export default function PrivacyPolicyPage() {
           </strong>{' '}
           No data is used to build a profile of you for marketing, and nothing is shared with
           recruiters, employers or job boards.
+        </li>
+        <li>
+          The urhired.ie website is separate from the app and works differently. It measures visits
+          with PostHog and Vercel Web Analytics whichever cookie choice you make. Your choice
+          decides only whether PostHog may store an identifier on your device. Section 16 explains
+          this.
         </li>
         <li>
           Your spoken interview audio streams from your phone to our voice provider so Tessa can
@@ -231,12 +238,13 @@ export default function PrivacyPolicyPage() {
         and any interview reminders you scheduled. All of it goes when you delete the app.
       </p>
 
-      <h3>3.10 What we do not collect</h3>
+      <h3>3.10 What the app does not collect</h3>
       <p>
-        No location data. No contacts. No photos or camera access. No advertising ID. No device
-        fingerprinting. No third-party analytics or crash-reporting software. No tracking across
-        other companies&apos; apps or websites.
+        In the app: no location data. No contacts. No photos or camera access. No advertising ID. No
+        device fingerprinting. No third-party analytics or crash-reporting software. No tracking
+        across other companies&apos; apps or websites.
       </p>
+      <p>The website is different. It uses analytics, described in section 16.</p>
 
       <hr />
 
@@ -332,6 +340,7 @@ export default function PrivacyPolicyPage() {
         Where we rely on legitimate interests, we have weighed them against your rights and use the
         least intrusive option that works. You can object, see section 12.
       </p>
+      <p>The legal basis for what the website does is in section 16.6.</p>
 
       <hr />
 
@@ -358,9 +367,10 @@ export default function PrivacyPolicyPage() {
 
       <h2>7. Who your information goes to</h2>
       <p>
-        We use a small number of processors. Each one is bound by a written data processing
-        agreement, each is limited to the purpose below, and none of them may use your data for
-        their own purposes or for training their models on our account&apos;s terms.
+        For the app and service we use a small number of processors. Each one is bound by a written
+        data processing agreement, each is limited to the purpose below, and none of them may use
+        your data for their own purposes or for training their models on our account&apos;s terms.
+        The website&apos;s providers are listed separately in section 16.5.
       </p>
       <div className="table-wrap">
         <table>
@@ -491,6 +501,7 @@ export default function PrivacyPolicyPage() {
           </tbody>
         </table>
       </div>
+      <p>How long website data is kept is in section 16.7.</p>
 
       <hr />
 
@@ -573,8 +584,9 @@ export default function PrivacyPolicyPage() {
           interests.
         </li>
         <li>
-          <strong>Withdraw consent</strong>, for health answers, the microphone or reminders, at any
-          time, without affecting what was lawful before you withdrew it.
+          <strong>Withdraw consent</strong>, for health answers, the microphone, reminders or the
+          website&apos;s analytics cookie (section 16.8), at any time, without affecting what was
+          lawful before you withdrew it.
         </li>
       </ul>
       <p>
@@ -625,16 +637,359 @@ export default function PrivacyPolicyPage() {
 
       <hr />
 
-      <h2>16. Changes</h2>
+      <h2>16. The urhired.ie website</h2>
+      <p>
+        This section covers the website at www.urhired.ie. The website has no accounts and no
+        sign-in, and nothing on it is linked to a Tessa account.
+      </p>
+
+      <h3>16.1 The cookie banner</h3>
+      <p>
+        The first time you visit, a banner offers two choices: <strong>Accept all</strong> and{' '}
+        <strong>Only strictly necessary</strong> (labelled &quot;Necessary only&quot; on small
+        screens).
+      </p>
+      <ul>
+        <li>
+          Until you choose, the site behaves as if you had chosen &quot;Only strictly
+          necessary&quot;.
+        </li>
+        <li>
+          Your choice is saved in your browser&apos;s local storage with an expiry date 180 days
+          ahead. After that the saved choice is removed on your next visit and the banner asks
+          again.
+        </li>
+        <li>
+          The saved choice stays in your browser and is not sent to us. The click on the banner
+          button is recorded by PostHog like any other click (section 16.2).
+        </li>
+        <li>
+          You can reopen the banner at any time with the &quot;Cookie settings&quot; link in the
+          website footer.
+        </li>
+      </ul>
+
+      <h3>16.2 PostHog analytics</h3>
+      <p>
+        We use PostHog to understand how the website is used. The PostHog script is built into the
+        site and starts on every page. Events are sent to PostHog&apos;s EU endpoint,
+        eu.i.posthog.com, and the script loads its settings and a helper file from
+        eu-assets.i.posthog.com.
+      </p>
+      <p>
+        <strong>
+          The banner does not turn PostHog on or off. Events are sent before you choose, after
+          &quot;Only strictly necessary&quot; and after &quot;Accept all&quot;. Your choice decides
+          only whether PostHog may store an identifier on your device.
+        </strong>
+      </p>
+      <p>In all three cases PostHog is sent:</p>
+      <ul>
+        <li>
+          A page view each time a page opens and, when you move on, how long you stayed and how far
+          you scrolled.
+        </li>
+        <li>
+          Clicks, changes to form fields and form submissions: which element it was, its visible
+          text, its styling classes and, for a link, the address it points to. What you type into a
+          field is not sent.
+        </li>
+        <li>
+          The full address of the page, including anything after a &quot;?&quot; such as campaign
+          tags, the page title, and the address of the site that referred you.
+        </li>
+        <li>
+          Your browser name and version, operating system, device type, screen and window size,
+          language, time zone and full user-agent string.
+        </li>
+        <li>A random visitor ID, a session ID and a window ID created by the script.</li>
+        <li>
+          Your IP address, which PostHog&apos;s servers receive with every request, as any web
+          server does.
+        </li>
+      </ul>
+      <p>
+        The website does not send your name, email address or any account detail to PostHog, and
+        events are sent as anonymous events without a person profile. On the date at the top of this
+        policy, session recording, heatmaps, surveys and automatic error capture were switched off
+        in our PostHog project.
+      </p>
+      <p>What your choice changes:</p>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">
+                <span className="sr-only">What changes</span>
+              </th>
+              <th scope="col">Before you choose, or &quot;Only strictly necessary&quot;</th>
+              <th scope="col">&quot;Accept all&quot;</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Stored on your device by PostHog</th>
+              <td>Nothing</td>
+              <td>
+                A cookie, a local storage entry and two session storage entries (section 16.4)
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Visitor ID</th>
+              <td>
+                Held in the page&apos;s memory only. Each full page load or reload gets a new one, so
+                page loads are not linked to each other by ID
+              </td>
+              <td>
+                Saved, so PostHog recognises the same browser across pages and on return visits
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Events sent to PostHog</th>
+              <td>Yes</td>
+              <td>Yes, the same events</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        If you choose &quot;Accept all&quot;, the visitor ID already in use on that page is the one
+        that is saved, so events sent from that page before you clicked are linked to it.
+      </p>
+
+      <h3>16.3 Vercel Web Analytics</h3>
+      <p>
+        The website also loads Vercel Web Analytics from our own domain. It is not controlled by the
+        cookie banner and runs whichever choice you make. For each page view it sends the page
+        address, including anything after a &quot;?&quot;, the page path, the address of the
+        referring page when you arrive from another site, and the script&apos;s version. It does not
+        set a cookie or use local storage on this website. Vercel receives your IP address and
+        browser details with the request, as any web host does.
+      </p>
+
+      <h3>16.4 Cookies and browser storage</h3>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name and type</th>
+              <th>Set when</th>
+              <th>What it holds</th>
+              <th>Lasts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>urhired-cookie-consent, local storage</td>
+              <td>You pick either option in the banner</td>
+              <td>Your choice and its expiry date</td>
+              <td>180 days</td>
+            </tr>
+            <tr>
+              <td>
+                ph_phc_&hellip;_posthog, cookie, set for urhired.ie and its subdomains
+              </td>
+              <td>Only after &quot;Accept all&quot;</td>
+              <td>
+                PostHog visitor ID and session ID, and the page address and referrer from when the
+                cookie was created
+              </td>
+              <td>365 days after it was last updated</td>
+            </tr>
+            <tr>
+              <td>ph_phc_&hellip;_posthog, local storage</td>
+              <td>Only after &quot;Accept all&quot;</td>
+              <td>The same PostHog IDs and PostHog&apos;s own settings</td>
+              <td>No expiry date. Stays until removed (section 16.8)</td>
+            </tr>
+            <tr>
+              <td>
+                ph_phc_&hellip;_posthog and ph_phc_&hellip;_session_registered_properties, session
+                storage
+              </td>
+              <td>Only after &quot;Accept all&quot;</td>
+              <td>Data PostHog uses within the current tab</td>
+              <td>Until you close the tab</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The part of each PostHog name shown as &quot;&hellip;&quot; is our PostHog project key. The
+        website sets no other cookies and has no advertising or social media trackers.
+      </p>
+
+      <h3>16.5 Other services and links</h3>
+      <ul>
+        <li>
+          <strong>Hosting.</strong> The website is served by Vercel, which receives your IP address
+          and request details in order to deliver the pages.
+        </li>
+        <li>
+          <strong>Fonts.</strong> Fonts are served from our own domain. Nothing is requested from
+          Google Fonts.
+        </li>
+        <li>
+          <strong>No embeds.</strong> There are no embedded video players, maps, chat widgets or
+          social media widgets. Pages load from www.urhired.ie and the two PostHog addresses in
+          section 16.2, and nowhere else.
+        </li>
+        <li>
+          <strong>Links that leave the site.</strong> The WhatsApp button, &quot;Book a demo&quot;
+          (Calendly), LinkedIn, the App Store and Google Play are ordinary links. Nothing is loaded
+          from or sent to those services until you click one. After that, their own privacy policies
+          apply.
+        </li>
+        <li>
+          <strong>Contact form.</strong> The form on the contact page sends nothing to our servers.
+          &quot;Send message&quot; opens your own email app with a draft to support@urhired.ie
+          containing what you typed. Nothing reaches us unless you send that email.
+        </li>
+      </ul>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>What it does on the website</th>
+              <th>Where</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>PostHog</td>
+              <td>Analytics events (section 16.2)</td>
+              <td>PostHog&apos;s EU endpoints, eu.i.posthog.com and eu-assets.i.posthog.com</td>
+            </tr>
+            <tr>
+              <td>Vercel</td>
+              <td>Hosts the website, and Web Analytics (section 16.3)</td>
+              <td>
+                Vercel&apos;s delivery network. This website&apos;s server functions are set to run
+                in Vercel&apos;s Washington, D.C. region in the United States
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <Placeholder>
+          To confirm: data processing agreements with PostHog and Vercel for the website, and the
+          safeguard for any website data processed outside the EEA.
+        </Placeholder>
+      </p>
+
+      <h3>16.6 Legal basis</h3>
+      <ul>
+        <li>
+          <strong>Storing and reading the PostHog cookie and storage entries:</strong> your consent,
+          given by choosing &quot;Accept all&quot;. Regulation 5 of the ePrivacy Regulations (S.I.
+          336 of 2011) and Art. 6(1)(a) GDPR.
+        </li>
+        <li>
+          <strong>Remembering your banner choice:</strong> strictly necessary to honour the choice
+          you made, so consent is not asked for it.
+        </li>
+        <li>
+          <strong>
+            Analytics that store nothing on your device (PostHog before or without &quot;Accept
+            all&quot;, and Vercel Web Analytics):
+          </strong>{' '}
+          not based on consent, because it runs whichever choice you make.{' '}
+          <Placeholder>
+            To confirm: legitimate interests, Art. 6(1)(f), in understanding how the website is
+            used.
+          </Placeholder>
+        </li>
+      </ul>
+
+      <h3>16.7 How long website data is kept</h3>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Kept for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Your banner choice, in your browser</td>
+              <td>180 days, then the banner asks again</td>
+            </tr>
+            <tr>
+              <td>PostHog cookie, in your browser</td>
+              <td>365 days after it was last updated, unless removed sooner (section 16.8)</td>
+            </tr>
+            <tr>
+              <td>PostHog local storage entry, in your browser</td>
+              <td>No expiry date. Stays until removed (section 16.8)</td>
+            </tr>
+            <tr>
+              <td>PostHog session storage entries, in your browser</td>
+              <td>Until you close the tab</td>
+            </tr>
+            <tr>
+              <td>Visitor ID when nothing is stored</td>
+              <td>Until the page is closed or reloaded</td>
+            </tr>
+            <tr>
+              <td>Analytics events held by PostHog</td>
+              <td>
+                <Placeholder>To confirm: retention period set on our PostHog project</Placeholder>
+              </td>
+            </tr>
+            <tr>
+              <td>Page-view data and request logs held by Vercel</td>
+              <td>
+                <Placeholder>To confirm: Vercel&apos;s retention periods for our plan</Placeholder>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>16.8 Changing your mind</h3>
+      <ul>
+        <li>
+          Click &quot;Cookie settings&quot; in the website footer and choose &quot;Only strictly
+          necessary&quot;. If &quot;Accept all&quot; was active, PostHog&apos;s cookie, local
+          storage entry and session storage entries are removed straight away, and a new visitor ID
+          is used from the next page load.
+        </li>
+        <li>
+          You can also clear cookies and site data for urhired.ie in your browser settings. That
+          removes everything in section 16.4, and the banner will ask again.
+        </li>
+        <li>
+          <strong>Neither step stops analytics events being sent.</strong> The website has no
+          setting that stops the events in sections 16.2 and 16.3. You can object to that
+          processing by writing to <a href="mailto:privacy@urhired.ie">privacy@urhired.ie</a>{' '}
+          (section 12).
+        </li>
+        <li>
+          <strong>One limit to know about.</strong> If 180 days pass after &quot;Accept all&quot;
+          and the banner asks again, PostHog stops reading the saved ID, but the cookie and storage
+          entries are not removed automatically, and choosing &quot;Only strictly necessary&quot; at
+          that point does not remove them either. They stay until the cookie expires or you clear
+          your browser&apos;s data for urhired.ie.
+        </li>
+        <li>Changing your choice does not delete events that were already sent.</li>
+      </ul>
+
+      <hr />
+
+      <h2>17. Changes</h2>
       <p>
         If we change this policy we will update the version and date at the top and, where the
         change matters to you, tell you in the app before it takes effect. Material changes to how we
-        use health answers always mean asking for your consent again.
+        use health answers always mean asking for your consent again. Website visitors have no
+        account with us, so for the website the updated policy on this page is the notice.
       </p>
 
       <hr />
 
-      <h2>17. Contact</h2>
+      <h2>18. Contact</h2>
       <p>
         <strong>URHired Limited</strong>, 6 Fern Road, Sandyford, Dublin, D18 FP98, Ireland
         <br />
@@ -795,6 +1150,10 @@ export default function PrivacyPolicyPage() {
 
       <h2>Appendix C. Sub-processor list</h2>
       <p>Publish this list and update it before adding anyone new.</p>
+      <p>
+        This list covers the Tessa app and service. The website&apos;s providers are in section
+        16.5.
+      </p>
       <div className="table-wrap">
         <table>
           <thead>

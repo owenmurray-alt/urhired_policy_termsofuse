@@ -26,7 +26,7 @@ const faqs: { question: string; answer: string; link?: { href: string; label: st
   {
     question: 'How is Tessa priced?',
     answer:
-      'The masterclass is complimentary. The pilot is a flat fee set according to the size of your cohort, so you know the full cost before you start. We share exact pricing on a demo call once we understand your programme.',
+      'Every learner gets a personal interview coach, ready whenever they want to practise, with no extra staff hours from your team. We shape a plan around your programme and the number of learners. Book a demo and see what Tessa could do for them.',
   },
   {
     question: 'Is Tessa suitable for neurodivergent learners?',

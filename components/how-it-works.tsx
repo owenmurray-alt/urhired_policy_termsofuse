@@ -42,7 +42,7 @@ function UploadStage() {
       </div>
 
       <span className="absolute right-4 top-[108px] flex h-[58px] -rotate-6 items-center justify-center rounded-full border-[6px] border-card bg-primary px-3 font-heading text-[1.375rem] leading-[1.2] text-primary-foreground shadow-tile">
-        Analyzing
+        Analysing
       </span>
 
       <div className="absolute bottom-7 right-0 flex w-[250px] max-w-[80%] items-center gap-3 rounded-l-[1.125rem] border-4 border-r-0 border-card bg-linear-to-b from-card to-muted px-3 py-2 shadow-float">

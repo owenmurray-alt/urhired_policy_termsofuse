@@ -22,7 +22,7 @@ const stats = [
 
 export function BarrierStats() {
   return (
-    <section aria-labelledby="barrier-heading" className="bg-secondary">
+    <section id="results" aria-labelledby="barrier-heading" className="bg-secondary">
       <div className="mx-auto flex w-full max-w-312 flex-col items-center gap-10 px-5 py-16 sm:px-6 md:gap-14 md:py-24">
         <SectionHeader
           id="barrier-heading"
